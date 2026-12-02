@@ -12,3 +12,4 @@ param administratorLogin string
 
 @description('The admin password of the SQL logical server.')
 @secure()
+param administratorLoginPassword string

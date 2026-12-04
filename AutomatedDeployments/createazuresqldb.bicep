@@ -13,3 +13,5 @@ param administratorLogin string
 @description('The admin password of the SQL logical server.')
 @secure()
 param administratorLoginPassword string
+
+resource sqlServer 'Microsoft.Sql/servers@2022-02-01' = {}

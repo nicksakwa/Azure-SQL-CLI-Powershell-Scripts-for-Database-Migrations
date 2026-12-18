@@ -14,4 +14,11 @@ param administratorLogin string
 @secure()
 param administratorLoginPassword string
 
-resource sqlServer 'Microsoft.Sql/servers@2022-02-01' = {}
+resource sqlServer 'Microsoft.Sql/servers@2022-02-01' = {
+    name: serverName
+    location: location
+    properties:{
+        administratorLogin: administratorLogin
+        administratorLoginPassword: administratorLoginPassword
+    }
+}

@@ -1,0 +1,1 @@
+$projectName = Read-Host -Prompt "Enter a project name for generating resource names"

@@ -7,3 +7,6 @@ $resourceGroupName = "${projectName}rg"
 
 # create a new resource
 New-AzResourceGroup -Name $resourceGroupName -Location $location
+
+# Deploy resource using Bicep file
+New-AzResourceGroupDeployment -ResourceGroupName $resourceGroupName -TemplateFile ./main.bicep -adminstratorLogin $administratorLoginPassword $adminPassword
